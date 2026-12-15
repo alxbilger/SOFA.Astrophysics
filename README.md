@@ -22,6 +22,8 @@ All are available with the templates `CudaVec3f` and `CudaVec3d` (if `SOFACUDA_D
 - `examples/python/galaxy.py`: evolution of a spiral galaxy. Run it with `runSofa galaxy.py` or `python galaxy.py [--particles N]`.
 - `examples/python/galaxy_collision.py`: collision of two spiral galaxies, with dark matter halos made of particles. Run it the same way.
 
+  ![Two spiral galaxies collide, grow tidal tails, and start to merge](doc/galaxy_collision.png)
+
 ## License
 
 SOFA.Astrophysics is distributed under the GNU Lesser General Public License, version 2.1 or (at your option) any later version (`LGPL-2.1-or-later`), like SOFA. See [LICENSE](LICENSE).
