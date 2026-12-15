@@ -23,6 +23,9 @@ All are available with the templates `CudaVec3f` and `CudaVec3d` (if `SOFACUDA_D
 - `examples/python/galaxy_collision.py`: collision of two spiral galaxies, with dark matter halos made of particles. Run it the same way.
 
   ![Two spiral galaxies collide, grow tidal tails, and start to merge](doc/galaxy_collision.png)
+- `examples/python/solar_system.py`: the Sun, the planets and the asteroid belt, from their configuration on January 1st, 2000. Run it with `runSofa solar_system.py` or `python solar_system.py [--asteroids N]`.
+
+  ![The Sun, the inner planets with their trails, the asteroid belt, Jupiter, and a part of the orbit of Saturn](doc/solar_system.png)
 
 ## License
 
