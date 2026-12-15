@@ -1,0 +1,17 @@
+// SPDX-FileCopyrightText: SOFA.Astrophysics contributors
+// SPDX-License-Identifier: LGPL-2.1-or-later
+#pragma once
+#include <sofa/config.h>
+
+#ifdef SOFA_BUILD_SOFA_ASTROPHYSICS
+#  define SOFA_TARGET @PROJECT_NAME@
+#  define SOFA_ASTROPHYSICS_API SOFA_EXPORT_DYNAMIC_LIBRARY
+#else
+#  define SOFA_ASTROPHYSICS_API SOFA_IMPORT_DYNAMIC_LIBRARY
+#endif
+
+namespace sofaastrophysics
+{
+    constexpr const char* MODULE_NAME = "@PROJECT_NAME@";
+    constexpr const char* MODULE_VERSION = "@PROJECT_VERSION@";
+}
