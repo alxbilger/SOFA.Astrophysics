@@ -26,6 +26,9 @@ All are available with the templates `CudaVec3f` and `CudaVec3d` (if `SOFACUDA_D
 - `examples/python/solar_system.py`: the Sun, the planets and the asteroid belt, from their configuration on January 1st, 2000. Run it with `runSofa solar_system.py` or `python solar_system.py [--asteroids N]`.
 
   ![The Sun, the inner planets with their trails, the asteroid belt, Jupiter, and a part of the orbit of Saturn](doc/solar_system.png)
+- `examples/python/tidal_moon.py`: an elastic moon, made of finite elements, is deformed by the tides of its planet. Run it with `runSofa tidal_moon.py` or `python tidal_moon.py [--resolution N]`.
+
+  ![A moon stretched towards its planet, colored by the elevation of its surface](doc/tidal_moon.png)
 
 ## License
 
